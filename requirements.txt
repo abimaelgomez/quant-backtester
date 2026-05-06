@@ -1,0 +1,8 @@
+numpy==1.24.3
+pandas==2.0.2
+plotly==5.14.0
+requests==2.31.0
+yfinance==0.2.31
+python-dotenv==1.0.0
+rich>=13.0.0
+readchar>=4.0.0
